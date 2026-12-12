@@ -1,0 +1,5 @@
+2400 3
+shelf 1040 4
+upright 1320 2
+brace 565 4
+trim 350 4
